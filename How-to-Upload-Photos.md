@@ -4,6 +4,7 @@
 Credential information is on Google Drive
 
 2. Click on File Manager (first icon) 
+![](https://drive.google.com/open?id=0B3mSKtBrTQNjb0F2RkhHUmdQX1k)
 
 3. Click on photogallery (folder)
 
@@ -11,6 +12,7 @@ Credential information is on Google Drive
 e.g. Adding photos for 2016-2017 MT:
 photogallery>2016-2017>MT>gall
 After going into the "gall" directory, click on 'upload'
+![](https://drive.google.com/open?id=0B3mSKtBrTQNjRkd1OGhOSC1sNlU)
 
 5. Drag and drop photos
 
