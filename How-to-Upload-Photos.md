@@ -3,7 +3,7 @@
 **0**. Sign up for a task on the [Google Sheets Here](https://docs.google.com/spreadsheets/d/1qrabOD6XMZyExEFis7jJD_hn1qwXDeQHta3U6BBbqlE/edit?usp=sharing)
 
 **1**. Log into cPanel: https://engsocsrv.skule.ca:2083/
-Credential information is on Google Drive
+Credential information is on Google Docs (KESA IT Info)
 
 **2**. Click on File Manager (first icon) 
 
